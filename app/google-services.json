@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "646098016862",
+    "firebase_url": "https://resqher-default-rtdb.firebaseio.com",
+    "project_id": "resqher",
+    "storage_bucket": "resqher.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:646098016862:android:2a0ef0b601d2e2635332cf",
+        "android_client_info": {
+          "package_name": "com.example.resqher"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "646098016862-lclmrm93aq7jlvef7okr6b01eh14rlee.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.resqher",
+            "certificate_hash": "43e4ecb6d4806d5804de62fbc335e65f24302dea"
+          }
+        },
+        {
+          "client_id": "646098016862-vf9ok36q2opbbk6sdbs5qsma4s6fdtk1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3gCmEh0IxgCOybdFsCfRKbQFKfJWbA8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "646098016862-vf9ok36q2opbbk6sdbs5qsma4s6fdtk1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

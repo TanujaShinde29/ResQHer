@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E6E7FF">
+
+  <!-- Background Arc -->
+
+  <!-- Title -->
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="277dp"
+      android:layout_alignParentTop="true"
+      android:layout_alignParentEnd="true"
+      android:layout_marginTop="-15dp"
+      android:layout_marginEnd="0dp"
+      android:background="@drawable/top_background_curve" />
+
+  <TextView
+      android:id="@+id/titleText"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_alignParentTop="true"
+      android:layout_marginTop="160dp"
+      android:layout_centerHorizontal="true"
+      android:fontFamily="sans-serif-medium"
+      android:text="Welcome Back!!!"
+      android:textColor="#FFFFFF"
+      android:textSize="24sp"
+      android:textStyle="bold" />
+
+
+
+  <!-- Email or Phone Input -->
+  <EditText
+      android:id="@+id/emailEditText"
+      android:layout_width="300dp"
+      android:layout_height="wrap_content"
+      android:layout_below="@id/titleText"
+      android:layout_centerHorizontal="true"
+      android:layout_marginTop="50dp"
+      android:background="@drawable/input_field_background"
+      android:hint="Email "
+      android:inputType="textEmailAddress"
+      android:padding="16dp"
+      android:textColor="#FFFFFF"
+      android:textColorHint="#B0B0B0"
+      android:textSize="16sp" />
+
+  <!-- Password Input -->
+  <EditText
+      android:id="@+id/passwordEditText"
+      android:layout_width="300dp"
+      android:layout_height="wrap_content"
+      android:layout_below="@id/emailEditText"
+      android:layout_centerHorizontal="true"
+      android:layout_marginTop="16dp"
+      android:background="@drawable/input_field_background"
+      android:hint="Password"
+      android:inputType="textPassword"
+      android:padding="16dp"
+      android:textColor="#FFFFFF"
+      android:textColorHint="#B0B0B0"
+      android:textSize="16sp" />
+
+  <!-- Sign In Button -->
+  <Button
+      android:id="@+id/signInButton"
+      android:layout_width="300dp"
+      android:layout_height="45dp"
+      android:layout_below="@id/genderRecognitionButton"
+      android:layout_centerHorizontal="true"
+      android:layout_marginTop="12dp"
+      android:background="@drawable/button_background"
+      android:text="Log In"
+      android:textColor="#FFFFFF"
+      android:textSize="18sp"
+      android:textStyle="bold" />
+
+  <!-- Gesture Drawing Area (Black Screen) -->
+  <com.example.resqher.GestureView
+      android:id="@+id/gestureArea"
+      android:layout_width="match_parent"
+      android:layout_height="220dp"
+      android:layout_below="@id/passwordEditText"
+      android:layout_alignParentEnd="true"
+      android:layout_marginTop="132dp"
+      android:layout_marginEnd="0dp"
+      android:background="#E6E7FF" />
+
+  <Button
+      android:id="@+id/genderRecognitionButton"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Recognize Gender"
+       android:layout_below="@id/passwordEditText"
+      android:layout_marginLeft="120dp"
+      android:layout_marginTop="16dp"
+      android:layout_gravity="center" />
+
+  <!-- ImageView to display captured image -->
+  <ImageView
+      android:id="@+id/imageView"
+      android:layout_width="wrap_content"
+      android:layout_height="200dp"
+      android:layout_marginTop="20dp"
+      android:src="@android:drawable/ic_menu_camera" />
+
+</RelativeLayout>

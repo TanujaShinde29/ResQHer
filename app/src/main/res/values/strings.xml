@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ResQHer</string>
+
+    <string name="app_logo">App Logo</string>
+    <string name="settings_icon">Settings Icon</string>
+    <string name="contact_icon">Contact Icon</string>
+    <string name="fake_call_widget">Fake Call</string>
+    <string name="safety_tips_action">Safety Tips</string>
+    <string name="home_button">Home</string>
+    <string name="alert_button">Alerts</string>
+    <string name="profile_button">Profile</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="default_web_client_id">your-client-id.apps.googleusercontent.com</string>
+    <string name="google_maps_key">AIzaSyAFOVaQENWOwRDLO3es17Cbxy5GzP11Vvs</string>
+    <string name="accessibility_service_desc">Accessibility service for emergency detection</string>
+
+</resources>

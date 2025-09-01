@@ -1,0 +1,22 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/home"
+        android:title="Home"
+        android:icon="@drawable/home" />
+    <item
+        android:id="@+id/emergency"
+        android:title="Emergency"
+        android:icon="@drawable/emergency" />
+    <item
+        android:id="@+id/tips"
+        android:title="Safety Tips"
+        android:icon="@drawable/tips" />
+    <item
+        android:id="@+id/location"
+        android:title="Location Sharing"
+        android:icon="@drawable/location" />
+    <item
+        android:id="@+id/profile"
+        android:title="Profile"
+        android:icon="@drawable/profile" />
+</menu>

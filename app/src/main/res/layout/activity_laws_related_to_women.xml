@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LawsRelatedToWomenActivity"
+    android:padding="16dp">
+
+    <!-- Card 1: Domestic Violence Act -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_law1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="8dp"
+        android:clickable="true"
+        android:onClick="navigateToLawDetail"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/law_title1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Law 1: Domestic Violence Act"
+                android:textSize="18sp"
+                android:textColor="#2C3E50"
+                android:textStyle="bold"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toTopOf="@id/law_description1"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/law_description1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="This law addresses issues of domestic violence and provides protections for victims."
+                android:textColor="#34495E"
+                android:textSize="14sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Card 2: Sexual Harassment at Workplace -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_law2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="8dp"
+        android:clickable="true"
+        android:onClick="navigateToLawDetail"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/law_title2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Law 2: Sexual Harassment at Workplace"
+                android:textSize="18sp"
+                android:textColor="#2C3E50"
+                android:textStyle="bold"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toTopOf="@id/law_description2"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/law_description2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="This law ensures a safe working environment by protecting women from sexual harassment."
+                android:textColor="#34495E"
+                android:textSize="14sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Card 3: Rape Laws -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_law3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="8dp"
+        android:clickable="true"
+        android:onClick="navigateToLawDetail"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/law_title3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Law 3: Rape Laws"
+                android:textSize="18sp"
+                android:textColor="#2C3E50"
+                android:textStyle="bold"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toTopOf="@id/law_description3"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/law_description3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="This law defines and punishes various forms of rape, ensuring justice for victims."
+                android:textColor="#34495E"
+                android:textSize="14sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,48 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    tools:context=".LateArrivalFragment">
+
+    <!-- Dialog Image -->
+    <ImageView
+        android:id="@+id/dialogImage"
+        android:layout_width="310dp"
+        android:layout_height="210dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/dialogue_bx"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Dialog Text -->
+    <TextView
+        android:id="@+id/dialogText"
+        android:layout_width="252dp"
+        android:layout_height="67dp"
+        android:gravity="center"
+        android:text="Stay Ahead! Alert your trusted ones!"
+        android:textColor="#070707"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/dialogImage"
+        app:layout_constraintEnd_toEndOf="@id/dialogImage"
+        app:layout_constraintStart_toStartOf="@id/dialogImage"
+        app:layout_constraintTop_toTopOf="@id/dialogImage"
+        app:layout_constraintVertical_bias="0.383" />
+
+    <!-- Lottie Animation -->
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lateArrivalAnimation"
+        android:layout_width="177dp"
+        android:layout_height="357dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/dialogImage"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/late_a" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
